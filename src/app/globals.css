@@ -1,26 +1,49 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+/* Tailwind v4 theme — design tokens from Pencil Component Library (Dark). */
+/* stylelint-disable-next-line at-rule-no-unknown -- Tailwind v4 @theme */
+@theme {
+	/* Typography */
+	--font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+	/* Semantic colors (use with bg-*, text-*, border-*, etc.) */
+	--color-background: #0a0a0a;
+	--color-foreground: #fafafa;
+	--color-muted: #0f0f0f;
+	--color-muted-foreground: #6b7280;
+	--color-border: #2a2a2a;
+	--color-primary: #10b981;
+	--color-primary-foreground: #0a0a0a;
+	--color-destructive: #ff5c33;
+	--color-destructive-foreground: #fafafa;
+	--color-card: #1a1a1a;
+	--color-card-foreground: #ffffff;
+	--color-ring: #10b981;
+	--color-input: #111111;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
+	/* Design tokens (same palette, named for layout/semantics) */
+	--color-page: #0a0a0a;
+	--color-surface: #0f0f0f;
+	--color-elevated: #1a1a1a;
+	--color-border-primary: #2a2a2a;
+	--color-border-focus: #10b981;
+	--color-text-primary: #fafafa;
+	--color-text-secondary: #6b7280;
+	--color-text-tertiary: #4b5563;
+	--color-accent-green: #10b981;
+	--color-accent-amber: #f59e0b;
+	--color-accent-red: #ef4444;
+	--color-accent-cyan: #06b6d4;
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+	/* Spacing (p-*, m-*, gap-*, etc.) */
+	--spacing-xs: 4px;
+	--spacing-sm: 8px;
+	--spacing-md: 16px;
+	--spacing-lg: 24px;
+	--spacing-xl: 40px;
+
+	/* Radius (rounded-*) */
+	--radius-none: 0;
+	--radius-m: 16px;
+	--radius-pill: 999px;
 }
