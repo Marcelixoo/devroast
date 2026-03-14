@@ -9,13 +9,14 @@ import { cn } from "@/lib/utils";
 const toggleVariants = tv({
 	slots: {
 		root: cn(
-			"inline-flex items-center justify-end rounded-[11px] p-[3px] w-10 h-[22px]",
-			"transition-colors cursor-pointer border-0",
+			"inline-flex items-center rounded-[11px] p-[3px] w-10 h-[22px]",
+			"transition-[color,background-color] cursor-pointer border-0",
+			"justify-start data-[checked]:justify-end",
 			"focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-500 focus-visible:ring-offset-2 focus-visible:ring-offset-neutral-950",
 			"data-[checked]:bg-emerald-500 data-[unchecked]:bg-neutral-800",
 		),
 		thumb: cn(
-			"size-4 rounded-full block transition-transform",
+			"size-4 shrink-0 rounded-full block transition-[background-color,transform] duration-200",
 			"data-[checked]:bg-neutral-950 data-[unchecked]:bg-gray-500",
 		),
 	},

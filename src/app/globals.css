@@ -47,3 +47,9 @@
 	--radius-m: 16px;
 	--radius-pill: 999px;
 }
+
+/* Code editor: use theme foreground for base text; Prism token colors from theme remain */
+.code-editor-body pre,
+.code-editor-body code {
+	color: var(--color-foreground);
+}
